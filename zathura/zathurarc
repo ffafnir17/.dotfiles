@@ -1,0 +1,12 @@
+
+set window-title-basename "true"
+set selection-clipboard "clipboard"
+
+include zathura-gruvbox-dark
+
+map <C-i> recolor
+
+set synctex true
+set synctex-editor-command "lyxclient -g %{input} %{line}"
+
+# vim: ft=conf
